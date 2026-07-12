@@ -29,12 +29,12 @@ To-Do-List/
 
 ## 📸 Preview
 
-_Add a screenshot of your project here_
+https://github.com/ayaz300/To-Do-List/blob/main/To%20Do%20List.png
 
 Example:
 
 ```
-![To Do List Preview](screenshot.png)
+![To Do List Preview](https://github.com/ayaz300/To-Do-List/blob/main/To%20Do%20List.png)
 ```
 
 ## 💻 How to Run
@@ -42,7 +42,7 @@ Example:
 1. Clone this repository:
 
 ```bash
-git clone https://github.com/your-username/To-Do-List.git
+git clone https://github.com/ayaz300/To-Do-List.git
 ```
 
 2. Open the project folder:
@@ -73,10 +73,6 @@ No installation or dependencies are required.
 ## 🤝 Contributing
 
 Contributions are welcome! Feel free to fork this repository and submit a pull request.
-
-## 📄 License
-
-This project is open-source and available under the MIT License.
 
 ---
 
