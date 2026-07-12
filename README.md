@@ -29,7 +29,7 @@ To-Do-List/
 
 ## 📸 Preview
 
-https://github.com/ayaz300/Calculator/blob/main/To-Do-0List.png
+https://github.com/ayaz300/Calculator/blob/main/To-Do-List.png
 
 ## 💻 How to Run
 
