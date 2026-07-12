@@ -1,2 +1,83 @@
-# To Do List
-📝 To-Do List App  A clean, modern To-Do List web app using HTML, CSS &amp; JS. Add tasks with Enter, delete tasks, and enjoy a responsive minimal UI. Built to practice DOM manipulation, event handling, and styling. Open index.html to run. ⭐ Star if you like it!
+# 📝 To Do List
+
+A simple and interactive **To Do List web application** built using **HTML, CSS, and JavaScript**. This project allows users to add tasks, remove completed tasks, and quickly add tasks using the Enter key.
+
+## 🚀 Features
+
+- ✅ Add new tasks
+- ❌ Delete tasks using the remove button
+- ⌨️ Add tasks by pressing the Enter key
+- 🎨 Clean and responsive user interface
+- ⚡ Fast and lightweight (no external libraries)
+
+## 🛠️ Technologies Used
+
+- **HTML5** - Structure of the application
+- **CSS3** - Styling and layout
+- **JavaScript** - Functionality and interactions
+
+## 📂 Project Structure
+
+```
+To-Do-List/
+│
+├── index.html      # Main HTML file
+├── style.css       # Styling file
+├── script.js       # JavaScript functionality
+└── README.md       # Project documentation
+```
+
+## 📸 Preview
+
+_Add a screenshot of your project here_
+
+Example:
+
+```
+![To Do List Preview](screenshot.png)
+```
+
+## 💻 How to Run
+
+1. Clone this repository:
+
+```bash
+git clone https://github.com/your-username/To-Do-List.git
+```
+
+2. Open the project folder:
+
+```bash
+cd To-Do-List
+```
+
+3. Open `index.html` in your browser.
+
+No installation or dependencies are required.
+
+## 🎯 How It Works
+
+1. Enter a task in the input field.
+2. Click the **Add Task** button or press **Enter**.
+3. The task will appear in the list.
+4. Click the **×** button to remove a task.
+
+## 🔮 Future Improvements
+
+- [ ] Add task completion/check-off feature
+- [ ] Save tasks using Local Storage
+- [ ] Add edit task functionality
+- [ ] Add dark mode
+- [ ] Add animations
+
+## 🤝 Contributing
+
+Contributions are welcome! Feel free to fork this repository and submit a pull request.
+
+## 📄 License
+
+This project is open-source and available under the MIT License.
+
+---
+
+⭐ If you like this project, consider giving it a star!
