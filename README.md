@@ -71,3 +71,9 @@ Contributions are welcome! Feel free to fork this repository and submit a pull r
 ---
 
 ⭐ If you like this project, consider giving it a star!
+
+## 👨‍💻 Author
+
+**Your Name**
+
+GitHub: https://github.com/ayaz300/
