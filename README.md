@@ -1,3 +1,4 @@
+<img width="1279" height="719" alt="To-Do-List" src="https://github.com/ayaz300/To-Do-List/blob/main/To-Do-List.png" />
 # 📝 To Do List
 
 A simple and interactive **To Do List web application** built using **HTML, CSS, and JavaScript**. This project allows users to add tasks, remove completed tasks, and quickly add tasks using the Enter key.
