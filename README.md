@@ -31,12 +31,6 @@ To-Do-List/
 
 https://github.com/ayaz300/To-Do-List/blob/main/To%20Do%20List.png
 
-Example:
-
-```
-![To Do List Preview](https://github.com/ayaz300/To-Do-List/blob/main/To%20Do%20List.png)
-```
-
 ## 💻 How to Run
 
 1. Clone this repository:
