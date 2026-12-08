@@ -1,4 +1,4 @@
-<img width="1279" height="719" alt="To-Do-List" src="https://github.com/ayaz300/To-Do-List/blob/main/To-Do-List.png" />
+<img width="1279" height="719" alt="To-Do-List" src="https://github.com/ayaz-abdullah/To-Do-List/blob/main/To-Do-List.png" />
 # 📝 To Do List
 
 A simple and interactive **To Do List web application** built using **HTML, CSS, and JavaScript**. This project allows users to add tasks, remove completed tasks, and quickly add tasks using the Enter key.
@@ -30,14 +30,14 @@ To-Do-List/
 
 ## 📸 Preview
 
-https://github.com/ayaz300/To-Do-List/blob/main/To-Do-List.png
+https://github.com/ayaz-abdullah/To-Do-List/blob/main/To-Do-List.png
 
 ## 💻 How to Run
 
 1. Clone this repository:
 
 ```bash
-git clone https://github.com/ayaz300/To-Do-List.git
+git clone https://github.com/ayaz-abdullah/To-Do-List.git
 ```
 
 2. Open the project folder:
@@ -77,4 +77,4 @@ Contributions are welcome! Feel free to fork this repository and submit a pull r
 
 **Your Name**
 
-GitHub: https://github.com/ayaz300/
+GitHub: https://github.com/ayaz-abdullah/
